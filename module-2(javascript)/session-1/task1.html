@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Delta Fitness</title>
+  </head>
+  <body>
+    <script>
+      function showAlert() {
+        alert("Delta Fitness");
+
+        console.log("Gym name: Delta Fitness");
+        console.log("The monthly fee is 1500");
+
+        // Calculate 3 month fee
+        let a = 1500;
+        console.log(a * 3 - 300);
+
+        console.log("Weekend offer on yearly plan:");
+
+        console.log((a * 20) / 100);
+
+        let name = prompt("enter your name");
+        alert("welcome to  delta fitness " + name);
+      }
+    </script>
+
+    <button onclick="showAlert()">Alert</button>
+  </body>
+</html>
