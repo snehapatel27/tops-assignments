@@ -16,12 +16,11 @@ let items = savedItems !== null
     ? JSON.parse(savedItems)
     : defaultItems;
 
-// Save Data Function
+
 function saveItems() {
     localStorage.setItem("kiranaItems", JSON.stringify(items));
 }
 
-// Show JSON Data
 function showJSON() {
     document.getElementById("jsonView").textContent =
         JSON.stringify(items, null, 2);
