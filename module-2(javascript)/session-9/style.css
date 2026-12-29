@@ -1,0 +1,102 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f4f7;
+    padding: 30px;
+}
+
+.container {
+    max-width: 800px;
+    margin: auto;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 25px;
+}
+
+h2 {
+    margin: 20px 0 15px;
+    color: #333;
+}
+
+.form {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+input {
+    flex: 1;
+    min-width: 120px;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    background: #287a54;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #195b3d;
+}
+
+#itemList {
+    list-style: none;
+}
+
+#itemList li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    padding: 12px;
+    margin-bottom: 10px;
+    background: #f1f1f1;
+    border-radius: 5px;
+}
+
+#itemList button {
+    margin: 3px;
+}
+
+#jsonView {
+    background: #222;
+    color: #00ff90;
+    padding: 15px;
+    border-radius: 5px;
+    overflow-x: auto;
+}
+
+#resetBtn {
+    background: #d93636;
+    margin-top: 20px;
+}
+
+@media (max-width: 600px) {
+    .form {
+        flex-direction: column;
+    }
+
+    #itemList li {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}

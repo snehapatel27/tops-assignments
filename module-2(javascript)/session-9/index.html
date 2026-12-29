@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kirana Price List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Kirana Price List</h1>
+
+        <div class="form">
+            <input type="text" id="itemName" placeholder="Enter item name">
+            <input type="number" id="itemPrice" placeholder="Enter price">
+            <input type="number" id="itemStock" placeholder="Enter stock">
+
+            <button id="addBtn">Add Item</button>
+        </div>
+
+        <h2>Items List</h2>
+
+        <ul id="itemList"></ul>
+
+        <h2>JSON Data</h2>
+        <pre id="jsonView"></pre>
+
+        <button id="resetBtn">Reset Prices</button>
+    </div>
+
+    <script src="prices.js"></script>
+</body>
+</html>
