@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Green Valley Society</title>
+</head>
+<body>
+
+    <h1 id="boardTitle"></h1>
+
+    <p id="boardDate"></p>
+
+    <h3>Notice Board</h3>
+
+    <ul id="noticeList">
+        <li>Society meeting on Sunday</li>
+        <li class="urgent">Water supply maintenance tomorrow</li>
+        <li>Keep the society clean</li>
+    </ul>
+
+    <p>
+        Total notices: <span id="noticeCount">3</span>
+    </p>
+
+    <input
+        type="text"
+        id="newNotice"
+        placeholder="Enter new notice"
+    >
+
+    <span id="charCount">0</span> characters
+
+    <br><br>
+
+    <select id="category">
+        <option value="Maintenance">Maintenance</option>
+        <option value="Event">Event</option>
+        <option value="Security">Security</option>
+    </select>
+
+    <button id="addBtn">Add Notice</button>
+
+    <button id="clearBtn">Clear All</button>
+
+    <script src="board.js"></script>
+
+</body>
+</html>

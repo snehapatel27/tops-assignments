@@ -12,7 +12,6 @@ urgentNotice.style.fontWeight = "bold";
 urgentNotice.style.backgroundColor = "lightyellow";
 
 
-
 let count = 3;
 
 let text = document.getElementById("newNotice").value;
